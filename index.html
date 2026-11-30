@@ -4,8 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ideal Averages</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Blake's Sites">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#f5f7fa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0f14" media="(prefers-color-scheme: dark)">
+<script>if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("/sw.js", { scope: "/" }).catch(() => {}));</script>
 <meta name="description" content="Type your average in one cubing event and see the matching times in every other event, matched using the current top 10 all-round cubers. Updated daily from the WCA export.">
-<meta name="theme-color" content="#0b0f14">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ideal Averages">
 <meta property="og:title" content="Ideal Averages">
@@ -122,10 +129,16 @@
   footer { color: var(--muted); font-size: .82rem; margin-top: 26px; }
   footer a { color: var(--accent); }
   [hidden] { display: none !important; }
+  .appnav { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; font-size: 13px; font-weight: 600; margin: 0 0 12px; }
+  .appnav a { color: var(--muted); text-decoration: none; }
+  .appnav a:hover { color: var(--accent); }
+  .appnav a[aria-current] { color: var(--accent); }
+  .appnav .home { color: var(--text); margin-right: auto; }
 </style>
 </head>
 <body>
 <div class="wrap">
+  <nav class="appnav" aria-label="Sites"><a class="home" href="/">← Blake's Sites</a><a href="/pr-streaks/">Streaks</a><a href="/ideal-averages/" aria-current="page">Averages</a><a href="/cubing-ranks/">Ranks</a><a href="/cubing-wrapped/">Wrapped</a></nav>
   <h1>Ideal Averages</h1>
   <p class="sub">Your average in one event, matched to every other event using today’s top 10 all-round cubers.</p>
   <div class="tabs" role="tablist">
